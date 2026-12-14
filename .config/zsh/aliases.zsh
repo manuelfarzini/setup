@@ -10,19 +10,23 @@ alias cl="clear; clear; clear;"
 alias md="mkdir"
 
 # Eza
-alias ls="eza --group-directories-first --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias ll="eza --long --group-directories-first --color=always  --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias la="eza --all --group-directories-first --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias lla="eza --long --all --group-directories-first --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias ld="eza -D --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias lld="eza -D --long --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias llad="eza -D --long --all --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias lf="eza -f --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias llf="eza -f --long --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias llaf="eza -f --long --all --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
-alias lt1="eza --tree --level=1"
-alias lt2="eza --tree --level=2"
-alias lt3="eza --tree --level=3"
+
+alias ls="eza --group-directories-first --sort=extension --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+alias ll="eza --long --group-directories-first --sort=extension --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+alias la="eza --all --group-directories-first --sort=extension --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+alias lla="eza --long --all --group-directories-first --sort=extension --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+
+alias ld="eza -D --sort=name --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+alias lld="eza -D --long --sort=name --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+alias llad="eza -D --long --all --sort=name --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+
+alias lf="eza -f --sort=extension --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+alias llf="eza -f --long --sort=extension --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+alias llaf="eza -f --long --all --sort=extension --color=always --no-filesize --icons=never --no-time --no-user --no-permissions"
+
+alias lt1="eza --tree --level=1 --group-directories-first --sort=extension"
+alias lt2="eza --tree --level=2 --group-directories-first --sort=extension"
+alias lt3="eza --tree --level=3 --group-directories-first --sort=extension"
 
 # python
 alias python="python3"
