@@ -40,7 +40,7 @@ typeset -gA ZSH_HIGHLIGHT_STYLES
 ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=red'
 
 # History Substring Search
-typeset -g HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_FOUND='fg=#7b8b07,bg=#f7f7f1,bold'
+typeset -g HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_FOUND='fg=#81961f,bg=#f3f3f3,bold'
 
 # Completions
 zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*'
@@ -54,10 +54,10 @@ autoload -U compinit; compinit
 source ~/.config/zsh/plugins/fzf-tab/fzf-tab.plugin.zsh
 source ~/.config/zsh/plugins/fzf-tab-source/fzf-tab-source.plugin.zsh
 export FZF_DEFAULT_OPTS="
-  --color=fg:#1f2333,bg:#f7f7f1,hl:#c78707
-  --color=fg+:#1f2333,bg+:#f7f7f1,hl+:#7b8b07
-  --color=info:#c78707,prompt:#7b8b07,pointer:#c78707
-  --color=marker:#c78707,spinner:#c78707,header:#c78707"
+  --color=fg:#000000,bg:#f3f3f3,hl:#d19626
+  --color=fg+:#000000,bg+:#e6e6e6,hl+:#81961f
+  --color=info:#d19626,prompt:#81961f,pointer:#d19626
+  --color=marker:#d19626,spinner:#d19626,header:#d19626"
 
 # Bindings
 

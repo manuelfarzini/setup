@@ -1,120 +1,126 @@
 [mgr]
 # root
-cwd = { fg = "#9ea75b", bold = true }
+cwd = { fg = "#81961f", bold = true }
 # sort
 sort_by = "natural"
 sort_sensitive = false
 sort_dir_first = true
 # find
-find_keyword = { fg = "#ffffff", bg = "#26261c" }
-find_positon = { fg = "#ffffff", bg = "#26261c" }
+find_keyword = { fg = "#ffffff", bg = "#000000" }
+find_positon = { fg = "#ffffff", bg = "#000000" }
 # marker
-marker_marked = { fg = "#757559", bg = "#757559" }
-marker_selected = { fg = "#26261c", bg = "#26261c" }
-marker_copied = { fg = "#9ea75b", bg = "#9ea75b" }
-marker_cut = { fg = "#c6983b", bg = "#c6983b" }
-count_copied = { fg = "#26261c", bg = "#9ea75b" }
-count_cut = { fg = "#26261c", bg = "#c6983b" }
+marker_marked = { fg = "#565656", bg = "#565656" }
+marker_selected = { fg = "#000000", bg = "#000000" }
+marker_copied = { fg = "#81961f", bg = "#81961f" }
+marker_cut = { fg = "#d19626", bg = "#d19626" }
+count_copied = { fg = "#000000", bg = "#81961f" }
+count_cut = { fg = "#000000", bg = "#d19626" }
 # border
-border_style = { fg = "#a9a98a" }
+border_style = { fg = "#a8a8a8" }
 
 [indicator]
-parent = { fg = "#26261c", bg = "#e8e8db", bold = true }
-current = { fg = "#26261c", bg = "#e8e8db", bold = true }
-preview = { fg = "#26261c", bg = "#e8e8db", bold = true }
+parent = { fg = "#000000", bg = "#e6e6e6", bold = true }
+current = { fg = "#000000", bg = "#e6e6e6", bold = true }
+preview = { fg = "#000000", bg = "#e6e6e6", bold = true }
 
 [mode]
-normal_main = { fg = "#26261c", bg = "#e8e8db", bold = true }
-normal_alt = { fg = "#f3f3eb", bg = "#626246", bold = false }
-select_main = { fg = "#26261c", bg = "#e8e8db", bold = true }
-select_alt = { fg = "#f3f3eb", bg = "#626246", bold = false }
-unset_main = { fg = "#26261c", bg = "#e8e8db", bold = true }
-unset_alt = { fg = "#f3f3eb", bg = "#626246", bold = false }
+normal_main = { fg = "#000000", bg = "#e6e6e6", bold = true }
+normal_alt = { fg = "#f3f3f3", bg = "#565656", bold = false }
+select_main = { fg = "#000000", bg = "#e6e6e6", bold = true }
+select_alt = { fg = "#f3f3f3", bg = "#565656", bold = false }
+unset_main = { fg = "#000000", bg = "#e6e6e6", bold = true }
+unset_alt = { fg = "#f3f3f3", bg = "#565656", bold = false }
 
 [status]
-overall = { fg = "#26261c", bg = "#dedecc" }
+overall = { fg = "#000000", bg = "#d6d6d6" }
 # progress
-progress_label = { fg = "#26261c", bg = "#e8e8db", bold = false }
-progress_normal = { fg = "#26261c", bg = "#e8e8db", bold = false }
-progress_error = { fg = "#26261c", bg = "#e8e8db", bold = false }
+progress_label = { fg = "#000000", bg = "#e6e6e6", bold = false }
+progress_normal = { fg = "#000000", bg = "#e6e6e6", bold = false }
+progress_error = { fg = "#000000", bg = "#e6e6e6", bold = false }
 # permissions
-perm_read = { fg = "#626246" }
-perm_write = { fg = "#626246" }
-perm_exec = { fg = "#626246" }
-perm_sep = { fg = "#26261c" }
+perm_read = { fg = "#565656" }
+perm_write = { fg = "#565656" }
+perm_exec = { fg = "#565656" }
+perm_sep = { fg = "#000000" }
 
 [which]
-mask = { fg = "#9d9d68" }
+mask = { fg = "#a8a8a8" }
 
 [filetype]
 rules = [
-    { url = "*", fg = "#26261c" },
-    { url = "*/", fg = "#626246", bold = true },
+    { url = "*", fg = "#000000" },
+    { url = "*/", fg = "#565656", bold = true },
 ]
 
 [icon]
 dirs = [
-    { name = "Desktop", text = "", fg = "#626246" }, 
-    { name = "Documents", text = "", fg = "#626246" }, 
-    { name = "Downloads", text = "", fg = "#626246" }, 
-    { name = "Library", text = "", fg = "#626246" }, 
-    { name = "Movies", text = "", fg = "#626246" }, 
-    { name = "Music", text = "", fg = "#626246" }, 
-    { name = "Personal", text = "", fg = "#626246" },
-    { name = "Pictures", text = "", fg = "#626246" }, 
+    { name = "Desktop", text = "", fg = "#565656" }, 
+    { name = "Documents", text = "", fg = "#565656" }, 
+    { name = "Downloads", text = "", fg = "#565656" }, 
+    { name = "Library", text = "", fg = "#565656" }, 
+    { name = "Movies", text = "", fg = "#565656" }, 
+    { name = "Music", text = "", fg = "#565656" }, 
+    { name = "Personal", text = "", fg = "#565656" },
+    { name = "Pictures", text = "", fg = "#565656" }, 
 ]
 prepend_conds = [
-    { if = "dir", text = "", fg = "#626246" }, 
+    { if = "dir", text = "", fg = "#565656" }, 
 ]
 prepend_exts = [
-    { name = "rs", text = "", fg = "#26261c" },
-    { name = "lua", text = "", fg = "#26261c" },
-    { name = "txt", text = "", fg = "#26261c" },
-    { name = "json", text = "", fg = "#26261c" },
-    { name = "md", text = "", fg = "#26261c" },
-    { name = "pdf", text = "", fg = "#26261c" },
-    { name = "go", text = "󰟓", fg = "#26261c" },
-    { name = "c", text = "", fg = "#26261c" },
-    { name = "cc", text = "", fg = "#26261c" },
-    { name = "cpp", text = "", fg = "#26261c" },
-    { name = "c++", text = "", fg = "#26261c" },
-    { name = "js", text = "", fg = "#26261c" },
-    { name = "py", text = "󰌠", fg = "#26261c" },
-    { name = "png", text = "", fg = "#26261c" },
-    { name = "jpg", text = "", fg = "#26261c" },
-    { name = "ini", text = "", fg = "#26261c" },
-    { name = "toml", text = "", fg = "#26261c" },
-    { name = "config", text = "", fg = "#26261c" },
-    { name = "mp3", text = "", fg = "#26261c" },
-    { name = "wav", text = "󰥛", fg = "#26261c" },
-    { name = "zip", text = "", fg = "#26261c" },
-    { name = "sh", text = "", fg = "#26261c" },
-    { name = "mov", text = "", fg = "#26261c" },
-    { name = "mp4", text = "", fg = "#26261c" },
-    { name = "*", is = "orphan", text = "", fg = "#26261c" },
+    { name = "rs", text = "", fg = "#000000" },
+    { name = "lua", text = "", fg = "#000000" },
+    { name = "txt", text = "", fg = "#000000" },
+    { name = "json", text = "", fg = "#000000" },
+    { name = "md", text = "", fg = "#000000" },
+    { name = "pdf", text = "", fg = "#000000" },
+    { name = "go", text = "󰟓", fg = "#000000" },
+    { name = "c", text = "", fg = "#000000" },
+    { name = "cc", text = "", fg = "#000000" },
+    { name = "cpp", text = "", fg = "#000000" },
+    { name = "c++", text = "", fg = "#000000" },
+    { name = "js", text = "", fg = "#000000" },
+    { name = "py", text = "󰌠", fg = "#000000" },
+    { name = "png", text = "", fg = "#000000" },
+    { name = "jpg", text = "", fg = "#000000" },
+    { name = "ini", text = "", fg = "#000000" },
+    { name = "toml", text = "", fg = "#000000" },
+    { name = "config", text = "", fg = "#000000" },
+    { name = "mp3", text = "", fg = "#000000" },
+    { name = "wav", text = "󰥛", fg = "#000000" },
+    { name = "zip", text = "", fg = "#000000" },
+    { name = "sh", text = "", fg = "#000000" },
+    { name = "mov", text = "", fg = "#000000" },
+    { name = "mp4", text = "", fg = "#000000" },
+    { name = "*", is = "orphan", text = "", fg = "#000000" },
 ] 
 
 # zfore        = "#000000",
 # zback        = "#ffffff",
-# fore         = "#26261c",
-# back         = "#f3f3eb",
-# line         = "#efefe5",
-# select_bg    = "#bbd0df",
-# vm_bg        = "#ceceb3",
-# value1       = "#7b8b07",
-# value2       = "#c88a07",
-# type         = "#626246",
-# keyword      = "#694c5f",
-# path         = "#7d1211",
-# preproc      = "#c3c09a",
-# macro        = "#7a4f20",
-# comment1     = "#af9c78",
-# comment2     = "#997f51",
-# note         = "#97bea9",
-# error        = "#464ea3",
-# warn         = "#7ea8cf",
-# green_value  = "#7b8b07",
-# orange_value = "#c88a07",
-# red_path     = "#7d1211",
-# orange_teles = "#b55e0b",
-# orange_mason = "#ec9216",
+# fore         = "#000000",
+# back         = "#f3f3f3",
+# line         = "#f0f0f0",
+# select_bg    = "#bed6e6",
+# vm_bg        = "#d5d5d0",
+# value1       = "#81961f",
+# value2       = "#81961f",
+# type         = "#565656",
+# keyword      = "#565656",
+# path         = "#81961f",
+# preproc      = "#c2c2c2",
+# macro        = "#76582c",
+# comment1     = "#979797",
+# note         = "#8ca4b4",
+# error        = "#b22f25",
+# warn         = "#d19626",
+# dtype        = "#214cc2",
+# param        = "#214cc2",
+# enum         = "#81961f",
+# grey1        = "#5c5c5c",
+# grey2        = "#a8a8a8",
+# grey3        = "#d6d6d6",
+# grey4        = "#e6e6e6",
+# slate1       = "#3e5a6b",
+# slate2       = "#557387",
+# slate3       = "#7b95a6",
+# slate4       = "#a8bcc9",
+# orange4      = "#d19626",

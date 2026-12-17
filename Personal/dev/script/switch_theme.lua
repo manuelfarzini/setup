@@ -57,26 +57,26 @@ local palettes = {
   },
   light = {
     "ffffff",
-    "f7f7f1",
-    "f3f3eb",
-    "281f1e",
-    "1a230f",
-    "11110a",
-    "606040",
-    "ceceb3",
-    "a4a475",
-    "b9702a",
-    "b96e2a",
-    "394cae",
-    "f74c5a",
-    "f74c5d",
-    "8a6e13",
-    "984138",
-    "c52b22",
-    "e16653",
-    "778f27",
-    "667b22",
-    "8e6958",
+    "f3f3f3",
+    "f0f0f0",
+    "000000",
+    "000000",
+    "000000",
+    "5c5c5c",
+    "a8a8a8",
+    "d6d6d6",
+    "d19626",
+    "d19626",
+    "214cc2",
+    "b22f25",
+    "d19626",
+    "81961f",
+    "76582c",
+    "b22f25",
+    "b22f25",
+    "81961f",
+    "81961f",
+    "979797",
     "00FFFF",
     "FF00FF",
   },
@@ -148,31 +148,35 @@ print("Theme switched to: " .. new_theme)
 -- grey2_old   : #c2b58b
 -- grey3_old   : #ac9863
 -- Light Theme Colors
--- bblack  : #ffffff
--- black1  : #f7f7f1
--- line    : #f3f3eb
--- blackR  : #281f1e
--- blackG  : #1a230f
--- white1  : #11110a
--- grey1   : #606040
--- grey2   : #ceceb3
--- grey3   : #a4a475
--- orange1 : #b9702a
--- orange2 : #b96e2a
--- blue1   : #394cae
--- err     : #f74c5a
--- warn    : #f74c5d  
--- dark1   : #8a6e13
---#c76c6c
---#916A22
---#f7774c
---#c79a6c
---#347dcd
--- red1    : #984138
--- red2    : #984338
--- red3    : #e16653
--- green1  : #778f27
--- green2  : #667b22
--- comment : #8e6958
--- test2   : #00FFFF
--- test1   : #FF00FF
+-- zfore    : #000000
+-- zback    : #ffffff
+-- fore     : #000000
+-- back     : #f3f3f3
+-- line     : #f0f0f0
+-- sel_bg   : #bed6e6
+-- vm_bg    : #d5d5d0
+-- value1   : #81961f
+-- value2   : #81961f
+-- type     : #565656
+-- keyword  : #565656
+-- path     : #81961f
+-- preproc  : #c2c2c2
+-- macro    : #76582c
+-- comment1 : #979797
+-- note     : #8ca4b4
+-- error    : #b22f25
+-- warn     : #d19626
+-- dtype    : #214cc2
+-- param    : #214cc2
+-- enum     : #81961f
+-- grey1    : #5c5c5c
+-- grey2    : #a8a8a8
+-- grey3    : #d6d6d6
+-- grey4    : #e6e6e6
+-- slate1   : #3e5a6b
+-- slate2   : #557387
+-- slate3   : #7b95a6
+-- slate4   : #a8bcc9
+-- orange4  : #d19626
+-- test2    : #00FFFF
+-- test1    : #FF00FF

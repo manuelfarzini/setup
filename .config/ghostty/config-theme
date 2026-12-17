@@ -40,25 +40,25 @@ term = xterm-256color
 bold-color = bright
 
 # Main colors
-foreground = 26261c
-background = f3f3eb
+foreground = 000000
+background = f3f3f3
 
 # Normal colors
-palette = 0=#b3b390
-palette = 1=#747453
-palette = 2=#7b8b07
-palette = 3=#26261c
-palette = 4=#747453
-palette = 5=#c68909
-palette = 6=#747453
-palette = 7=#26261c
+palette = 0=#a8a8a8
+palette = 1=#565656
+palette = 2=#81961f
+palette = 3=#000000
+palette = 4=#565656
+palette = 5=#81961f
+palette = 6=#565656
+palette = 7=#000000
 
 # Bright colors
-palette = 8=#b3b390
-palette = 9=#931514
-palette = 10=#931514
-palette = 11=#26261c
-palette = 12=#626246
-palette = 13=#c27070
-palette = 14=#626246
-palette = 15=#b3b390
+palette = 8=#a8a8a8
+palette = 9=#b22f25
+palette = 10=#b22f25
+palette = 11=#000000
+palette = 12=#565656
+palette = 13=#d19626
+palette = 14=#565656
+palette = 15=#a8a8a8
